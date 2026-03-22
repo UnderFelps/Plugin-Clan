@@ -1,0 +1,8 @@
+name: BClan
+version: 1.0
+main: br.felps.clan.Clan
+api-version: 1.21
+commands:
+  clan:
+    description: Comandos do sistema de clan
+    usage: /clan <criar|entrar|sair|info> [args]
